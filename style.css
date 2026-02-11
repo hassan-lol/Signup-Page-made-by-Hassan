@@ -1,0 +1,88 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'lato',sans-serif;
+}
+.outer-box{
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(to top left , #3ed8ff , #a8f5ff);
+}
+.inner-box{
+    width: 400px;
+    margin: 0 auto;
+    position: relative;
+    top: 40%;
+    transform: translateY(-50%);
+    padding: 20px 40px;
+    border-radius: 10px;
+    background: #ffffffcc;
+    backdrop-filter: blur(5px);
+    box-shadow: 2px 2px 5px #16a1c4;
+    z-index: 2;
+    
+}
+.signup-header h1{
+    font-size: 2.5rem;
+    color: #212121;
+}
+.signup-header p{
+    font-size: 0.9rem;
+    color: #585755;
+}
+.Signup-body{
+    margin: 20px 0px;
+}
+.Signup-body p {
+    margin: 10px 0px;
+}
+.Signup-body p label {
+    display: inline-block;
+    font-weight: bold;
+}
+.Signup-body p input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #cccc;
+    border-radius: 9px;
+    margin-top: 8px;
+    font-size: 0.8rem;
+}
+.Signup-body p input[type="submit"] {
+    background: #278dbd;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+.Signup-body p input[type="submit"]:hover{
+    background-color: #187a8b;
+}
+.signup-footer p{
+    color: #585755;
+    text-align: center;
+}
+.signup-footer p a {
+    color: #18778f;
+}
+.circle{
+    height: 300px;
+    width: 300px;
+    border-radius: 200px;
+    background: linear-gradient(to top right , #ffffff33 , #ffffff );
+    position: absolute;
+}
+.c1{
+    top: 100px;
+    left: 40px;
+}
+.c2{
+    bottom: 200px;
+    right: 40px;
+}
